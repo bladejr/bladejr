@@ -1,13 +1,14 @@
 # Hi, I'm bladejr 👋
 
-Welcome to my GitHub profile. This is where I share projects, experiments, and things I'm learning.
+Cybersecurity-focused Computer Science master's student based in Warsaw, Poland.
 
 ---
 
 ## About
 
-- Building and sharing projects here on GitHub
-- Exploring new ideas through code and collaboration
+- Studying Computer Science at the master's level
+- Focused on cybersecurity
+- Based in Warsaw, Poland
 
 ## GitHub
 
